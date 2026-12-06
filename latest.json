@@ -1,11 +1,11 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd3JueWtNcXZJaUdOak1jc0I0V1FRWnpRdVUxdytDYVRadU1zRUNkRzlENVVPS2o1YllSUDg2Z2RBNkdTd0xFbEZyYzI5ZzBMS0ZkeXhWd0VQSFJCeHQ1R0pQZG5Zd2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc0MzQ4CWZpbGU6RnVvcmkgZGkgR29hbCBUb3RlbV8wLjEuNF94NjQtc2V0dXAuZXhlCktzaXhoQU1HZlpJS0VHNDNmdGhjbkxMdVFWN2VxMTlkSzJ4THdtSjcvNkJiVmY3ZXdDVk1Lb3dNQnY4SGQvWUprbWIwVlptK1pEZEdRbmErdU5aT0RBPT0K",
-                                             "url":  "https://github.com/PaoloViero/fuoridigoal-totem-releases/releases/download/v0.1.4/FuoriDiGoal-Totem_0.1.4_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd3JueWtNcXZJaU9TU3Y1UXB6S1lwQzJHTmw0UnRnbkxSMzRXUXFnS1UzNnJrUWswaUR6N2hWeEUydFpBQXk0U0Zhc3BYSiszekpZcldhblZ5Nnd2UXUrbkplaC90emdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc2Mjc2CWZpbGU6RnVvcmkgZGkgR29hbCBUb3RlbV8wLjEuNV94NjQtc2V0dXAuZXhlClJpM3lsT0taUVNiRXg3Mml4RlFRS2JYZzZrWUZFZG13R1ZhWlVKMTgrUFRsc0lzMkdsTjBJSDZjMFpoVFVEYkxiV0h0aHgwbnpqRytMR21WQzFxNkJBPT0K",
+                                             "url":  "https://github.com/PaoloViero/fuoridigoal-totem-releases/releases/download/v0.1.5/FuoriDiGoal-Totem_0.1.5_x64-setup.exe"
                                          }
                   },
-    "pub_date":  "2026-12-06T16:26:18Z",
-    "version":  "0.1.4",
-    "notes":  "Prova dell\u0027aggiornamento automatico del totem (senza riavvio del PC)."
+    "pub_date":  "2026-12-06T16:59:12Z",
+    "version":  "0.1.5",
+    "notes":  "Filmato demo piu\u0027 leggero (720p, 6 MB) caricato in memoria all\u0027avvio."
 }
